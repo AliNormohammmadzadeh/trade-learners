@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(1100px 480px at 8% -10%, rgba(232, 184, 74, 0.09), transparent 55%),
+    radial-gradient(900px 420px at 100% 0%, rgba(106, 166, 255, 0.08), transparent 50%),
+    #07090d;
+  color: #e7edf6;
+}
+
+::selection {
+  background: rgba(232, 184, 74, 0.35);
+}
+
+.card {
+  @apply rounded-2xl border border-line/90 bg-panel shadow-card;
+}
+
+.field {
+  @apply rounded-lg border border-line bg-ink px-3 py-2 text-sm text-white outline-none ring-gold/40 placeholder:text-muted focus:ring-2;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-panel2 px-3 py-2 text-sm font-medium text-white transition hover:border-gold/50 hover:text-gold;
+}
+
+.btn-active {
+  @apply border-gold/70 bg-gold/15 text-gold;
+}
+
+.chip {
+  @apply rounded-full border border-line px-3 py-1 text-xs font-medium text-muted transition hover:text-white;
+}
+
+.chip-active {
+  @apply border-gold/60 bg-gold/10 text-gold;
+}
+
+.pulse-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: #2fce9a;
+  box-shadow: 0 0 0 0 rgba(47, 206, 154, 0.7);
+  animation: pulse-ring 1.8s infinite;
+}
+
+@keyframes pulse-ring {
+  70% {
+    box-shadow: 0 0 0 7px rgba(47, 206, 154, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .pulse-dot {
+    animation: none;
+  }
+}
+
+.lesson-prose h2 {
+  margin-top: 1.8rem;
+  margin-bottom: 0.55rem;
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+  color: #f5f7fb;
+}
+
+.lesson-prose h3 {
+  margin-top: 1.3rem;
+  margin-bottom: 0.4rem;
+  font-size: 1.05rem;
+  color: #f5f7fb;
+}
+
+.lesson-prose p,
+.lesson-prose li {
+  color: #c5cedd;
+  line-height: 1.7;
+}
+
+.lesson-prose p {
+  margin: 0.75rem 0;
+}
+
+.lesson-prose ul,
+.lesson-prose ol {
+  margin: 0.4rem 0 0.9rem 1.2rem;
+}
+
+.lesson-prose ul {
+  list-style: disc;
+}
+
+.lesson-prose ol {
+  list-style: decimal;
+}
+
+.lesson-prose li {
+  margin: 0.28rem 0;
+}
+
+.lesson-prose strong {
+  color: #f7f4ea;
+  font-weight: 600;
+}
+
+.lesson-prose a {
+  color: #e8b84a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.lesson-prose blockquote {
+  margin: 1rem 0;
+  border-left: 3px solid #e8b84a;
+  border-radius: 0 0.75rem 0.75rem 0;
+  background: rgba(232, 184, 74, 0.07);
+  padding: 0.75rem 0.95rem;
+}
+
+.lesson-prose blockquote p {
+  margin: 0;
+}
+
+.lesson-prose code {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.86em;
+  border-radius: 0.35rem;
+  background: #1a2230;
+  padding: 0.1em 0.35em;
+}
+
+.lesson-prose table {
+  width: 100%;
+  margin: 1rem 0;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.lesson-prose th,
+.lesson-prose td {
+  border-bottom: 1px solid #2a3548;
+  padding: 0.45rem 0.4rem;
+  text-align: left;
+}
+
+.lesson-prose th {
+  color: #9aa6bd;
+  font-weight: 600;
+}
