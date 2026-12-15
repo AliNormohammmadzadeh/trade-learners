@@ -1,0 +1,62 @@
+name: Paper trading bot
+
+# Schedule plus a manual run. There is no push trigger: committing the paper
+# account cannot start this workflow again, and the account is stored on
+# bot-state so a site deploy that watches main is left alone.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Print Telegram messages instead of sending them"
+        type: boolean
+        default: false
+
+concurrency:
+  group: paper-trading-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  paper-trade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Load saved paper account
+        run: |
+          set -euo pipefail
+          git fetch origin bot-state || true
+          if git cat-file -e origin/bot-state:bot/state/portfolio.json 2>/dev/null; then
+            git show origin/bot-state:bot/state/portfolio.json > bot/state/portfolio.json
+            echo "Loaded the paper account from bot-state."
+          else
+            echo "No bot-state branch yet. Using the 100 USDT seed in the repo."
+          fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Run one paper-trading cycle
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '' }}
+        run: npm run bot
+
+      - name: Commit paper account
+        if: github.ref == 'refs/heads/main'
+        run: bash bot/scripts/publish-state.sh
