@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "cash": 100,
+  "equityPeak": 100,
+  "dayKey": "",
+  "dayStartEquity": 100,
+  "paused": false,
+  "pauseReason": null,
+  "lastDailySummaryDay": null,
+  "lastRunAt": null,
+  "positions": [],
+  "closedTrades": [],
+  "cooldowns": {},
+  "agentStats": {
+    "bollinger": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "breadth": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "btcLeader": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "chartPatterns": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "higherTimeframe": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "macd": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "momentum": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "riskAdvocate": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "supportResistance": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "trend": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "volatility": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    },
+    "volume": {
+      "weight": 1,
+      "resolved": 0,
+      "hits": 0
+    }
+  },
+  "pendingMessages": []
+}
