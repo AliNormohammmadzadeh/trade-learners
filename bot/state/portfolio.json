@@ -2,12 +2,12 @@
   "version": 1,
   "cash": 100.19335502,
   "equityPeak": 102.8746412,
-  "dayKey": "2026-12-17",
-  "dayStartEquity": 102.8746412,
+  "dayKey": "2026-12-18",
+  "dayStartEquity": 100.19335502,
   "paused": false,
   "pauseReason": null,
   "lastDailySummaryDay": null,
-  "lastRunAt": "2026-12-17T19:53:41.017Z",
+  "lastRunAt": "2026-12-17T23:23:05.544Z",
   "positions": [],
   "closedTrades": [
     {
