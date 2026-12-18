@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "cash": 66.79557002,
+  "cash": 33.39778501,
   "equityPeak": 102.8746412,
   "dayKey": "2026-12-18",
   "dayStartEquity": 100.19335502,
   "paused": false,
   "pauseReason": null,
   "lastDailySummaryDay": null,
-  "lastRunAt": "2026-12-18T02:37:03.650Z",
+  "lastRunAt": "2026-12-18T08:50:10.450Z",
   "positions": [
     {
       "id": "BNBUSDT-1797561423",
@@ -25,7 +25,7 @@
       "riskAmount": 1.38609306,
       "riskPct": 0.013834,
       "openedAt": 1797561423,
-      "lastCheckedTime": 1797560100,
+      "lastCheckedTime": 1797582600,
       "confidence": 0.38341814681879205,
       "votes": [
         {
@@ -112,6 +112,123 @@
           "agent": "btcLeader",
           "vote": "SELL",
           "confidence": 0.7266458726485103,
+          "reasons": [
+            "Bitcoin is leading down and this coin still moves with it."
+          ]
+        },
+        {
+          "agent": "riskAdvocate",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Nothing extreme to argue with."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SOLUSDT-1797583810",
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "qty": 3.01167417,
+      "entryPrice": 55.32,
+      "entryFill": 55.308936,
+      "stop": 55.66097033,
+      "target": 54.40587788,
+      "leverage": 5,
+      "margin": 33.31449876,
+      "notional": 166.57249382,
+      "entryFee": 0.08328625,
+      "riskAmount": 1.26085861,
+      "riskPct": 0.013531,
+      "openedAt": 1797583810,
+      "lastCheckedTime": 1797582600,
+      "confidence": 0.35314086268580946,
+      "votes": [
+        {
+          "agent": "trend",
+          "vote": "SELL",
+          "confidence": 0.88,
+          "reasons": [
+            "4h 50 EMA is below the 200 EMA and price is below both."
+          ]
+        },
+        {
+          "agent": "momentum",
+          "vote": "SELL",
+          "confidence": 0.7,
+          "reasons": [
+            "1h RSI is 43 and falling."
+          ]
+        },
+        {
+          "agent": "macd",
+          "vote": "HOLD",
+          "confidence": 0.3,
+          "reasons": [
+            "1h MACD has no fresh push."
+          ]
+        },
+        {
+          "agent": "bollinger",
+          "vote": "HOLD",
+          "confidence": 0.55,
+          "reasons": [
+            "Price is on the lower band, but the 4h trend is still down."
+          ]
+        },
+        {
+          "agent": "volume",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Volume is ordinary."
+          ]
+        },
+        {
+          "agent": "supportResistance",
+          "vote": "HOLD",
+          "confidence": 0.28,
+          "reasons": [
+            "Price is not close to a support or resistance cluster."
+          ]
+        },
+        {
+          "agent": "chartPatterns",
+          "vote": "SELL",
+          "confidence": 0.7125,
+          "reasons": [
+            "Inverse Head & Shoulders (forming) leans down."
+          ]
+        },
+        {
+          "agent": "volatility",
+          "vote": "SELL",
+          "confidence": 0.5,
+          "reasons": [
+            "ATR is in a normal range and the 1h trend is down."
+          ]
+        },
+        {
+          "agent": "higherTimeframe",
+          "vote": "SELL",
+          "confidence": 0.72,
+          "reasons": [
+            "The 1h and 4h trends agree down."
+          ]
+        },
+        {
+          "agent": "breadth",
+          "vote": "HOLD",
+          "confidence": 0.3,
+          "reasons": [
+            "Breadth is mixed (60% up over 4h)."
+          ]
+        },
+        {
+          "agent": "btcLeader",
+          "vote": "SELL",
+          "confidence": 0.7249577748959665,
           "reasons": [
             "Bitcoin is leading down and this coin still moves with it."
           ]
