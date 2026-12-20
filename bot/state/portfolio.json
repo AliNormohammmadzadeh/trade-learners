@@ -1,14 +1,132 @@
 {
   "version": 1,
-  "cash": 100,
+  "cash": 66.66666667,
   "equityPeak": 100,
   "dayKey": "2026-12-20",
   "dayStartEquity": 100,
   "paused": false,
   "pauseReason": null,
   "lastDailySummaryDay": "2026-12-19",
-  "lastRunAt": "2026-12-20T00:30:56.768Z",
-  "positions": [],
+  "lastRunAt": "2026-12-20T05:40:51.390Z",
+  "positions": [
+    {
+      "id": "BTCUSDT-1797745251",
+      "symbol": "BTCUSDT",
+      "side": "SELL",
+      "qty": 0.00358767,
+      "entryPrice": 46348.87,
+      "entryFill": 46339.600226,
+      "stop": 46576.28308622,
+      "target": 45699.51429986,
+      "leverage": 5,
+      "margin": 33.25020781,
+      "notional": 166.25103907,
+      "entryFee": 0.08312552,
+      "riskAmount": 1.04925156,
+      "riskPct": 0.014683,
+      "openedAt": 1797745251,
+      "lastCheckedTime": 1797743700,
+      "confidence": 0.4683333333333333,
+      "votes": [
+        {
+          "agent": "trend",
+          "vote": "SELL",
+          "confidence": 0.88,
+          "reasons": [
+            "4h 50 EMA is below the 200 EMA and price is below both."
+          ]
+        },
+        {
+          "agent": "momentum",
+          "vote": "SELL",
+          "confidence": 0.7,
+          "reasons": [
+            "1h RSI is 40 and falling."
+          ]
+        },
+        {
+          "agent": "macd",
+          "vote": "SELL",
+          "confidence": 0.55,
+          "reasons": [
+            "1h MACD is negative and expanding."
+          ]
+        },
+        {
+          "agent": "bollinger",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Price is inside the 15m bands."
+          ]
+        },
+        {
+          "agent": "volume",
+          "vote": "SELL",
+          "confidence": 0.85,
+          "reasons": [
+            "Volume is 4.1x the recent average on a red bar."
+          ]
+        },
+        {
+          "agent": "supportResistance",
+          "vote": "HOLD",
+          "confidence": 0.28,
+          "reasons": [
+            "Price is not close to a support or resistance cluster."
+          ]
+        },
+        {
+          "agent": "chartPatterns",
+          "vote": "HOLD",
+          "confidence": 0.4,
+          "reasons": [
+            "Chart patterns disagree with each other."
+          ]
+        },
+        {
+          "agent": "volatility",
+          "vote": "SELL",
+          "confidence": 0.5,
+          "reasons": [
+            "ATR is in a normal range and the 1h trend is down."
+          ]
+        },
+        {
+          "agent": "higherTimeframe",
+          "vote": "SELL",
+          "confidence": 0.72,
+          "reasons": [
+            "The 1h and 4h trends agree down."
+          ]
+        },
+        {
+          "agent": "breadth",
+          "vote": "SELL",
+          "confidence": 0.8,
+          "reasons": [
+            "0% of the universe is up over 4h, and this coin is with the sellers."
+          ]
+        },
+        {
+          "agent": "btcLeader",
+          "vote": "SELL",
+          "confidence": 0.62,
+          "reasons": [
+            "Bitcoin is the leader and its 4h trend is down."
+          ]
+        },
+        {
+          "agent": "riskAdvocate",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Nothing extreme to argue with."
+          ]
+        }
+      ]
+    }
+  ],
   "closedTrades": [],
   "cooldowns": {},
   "agentStats": {
