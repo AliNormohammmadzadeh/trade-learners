@@ -1,32 +1,30 @@
 {
   "version": 1,
-  "cash": 66.66666667,
+  "cash": 98.95074754,
   "equityPeak": 100,
   "dayKey": "2026-12-20",
   "dayStartEquity": 100,
   "paused": false,
   "pauseReason": null,
   "lastDailySummaryDay": "2026-12-19",
-  "lastRunAt": "2026-12-20T05:40:51.390Z",
-  "positions": [
+  "lastRunAt": "2026-12-20T11:12:20.733Z",
+  "positions": [],
+  "closedTrades": [
     {
       "id": "BTCUSDT-1797745251",
       "symbol": "BTCUSDT",
       "side": "SELL",
       "qty": 0.00358767,
-      "entryPrice": 46348.87,
       "entryFill": 46339.600226,
-      "stop": 46576.28308622,
-      "target": 45699.51429986,
-      "leverage": 5,
-      "margin": 33.25020781,
-      "notional": 166.25103907,
-      "entryFee": 0.08312552,
-      "riskAmount": 1.04925156,
-      "riskPct": 0.014683,
+      "exitFill": 46585.59834284,
+      "pnl": -1.04925246,
+      "pnlPct": -0.031556267738105305,
+      "fees": 0.1666924,
+      "exitReason": "stop",
       "openedAt": 1797745251,
-      "lastCheckedTime": 1797743700,
-      "confidence": 0.4683333333333333,
+      "closedAt": 1797747300,
+      "margin": 33.25020781,
+      "riskAmount": 1.04925156,
       "votes": [
         {
           "agent": "trend",
@@ -127,8 +125,9 @@
       ]
     }
   ],
-  "closedTrades": [],
-  "cooldowns": {},
+  "cooldowns": {
+    "BTCUSDT": 1797750900
+  },
   "agentStats": {
     "bollinger": {
       "weight": 1,
@@ -136,13 +135,13 @@
       "hits": 0
     },
     "breadth": {
-      "weight": 1,
-      "resolved": 0,
+      "weight": 0.9956363636363637,
+      "resolved": 1,
       "hits": 0
     },
     "btcLeader": {
-      "weight": 1,
-      "resolved": 0,
+      "weight": 0.9956363636363637,
+      "resolved": 1,
       "hits": 0
     },
     "chartPatterns": {
@@ -151,18 +150,18 @@
       "hits": 0
     },
     "higherTimeframe": {
-      "weight": 1,
-      "resolved": 0,
+      "weight": 0.9956363636363637,
+      "resolved": 1,
       "hits": 0
     },
     "macd": {
-      "weight": 1,
-      "resolved": 0,
+      "weight": 0.9956363636363637,
+      "resolved": 1,
       "hits": 0
     },
     "momentum": {
-      "weight": 1,
-      "resolved": 0,
+      "weight": 0.9956363636363637,
+      "resolved": 1,
       "hits": 0
     },
     "riskAdvocate": {
@@ -176,18 +175,18 @@
       "hits": 0
     },
     "trend": {
-      "weight": 1,
-      "resolved": 0,
+      "weight": 0.9956363636363637,
+      "resolved": 1,
       "hits": 0
     },
     "volatility": {
-      "weight": 1,
-      "resolved": 0,
+      "weight": 0.9956363636363637,
+      "resolved": 1,
       "hits": 0
     },
     "volume": {
-      "weight": 1,
-      "resolved": 0,
+      "weight": 0.9956363636363637,
+      "resolved": 1,
       "hits": 0
     }
   },
