@@ -1,132 +1,14 @@
 {
   "version": 1,
-  "cash": 67.15585579,
+  "cash": 103.54250807,
   "equityPeak": 105.48052997484729,
   "dayKey": "2026-12-23",
   "dayStartEquity": 100.73378369,
   "paused": false,
   "pauseReason": null,
   "lastDailySummaryDay": "2026-12-19",
-  "lastRunAt": "2026-12-22T21:30:04.879Z",
-  "positions": [
-    {
-      "id": "BNBUSDT-1797975004",
-      "symbol": "BNBUSDT",
-      "side": "BUY",
-      "qty": 0.29264684,
-      "entryPrice": 458.5,
-      "entryFill": 458.5917,
-      "stop": 454.34016165,
-      "target": 468.74673003,
-      "leverage": 4.004837631028361,
-      "margin": 33.51082519,
-      "notional": 134.20541377,
-      "entryFee": 0.06710271,
-      "riskAmount": 1.40436154,
-      "riskPct": 0.013941,
-      "openedAt": 1797975004,
-      "lastCheckedTime": 1797974100,
-      "confidence": 0.3941316313416969,
-      "votes": [
-        {
-          "agent": "trend",
-          "vote": "HOLD",
-          "confidence": 0.4,
-          "reasons": [
-            "The 4h trend is mixed."
-          ]
-        },
-        {
-          "agent": "momentum",
-          "vote": "BUY",
-          "confidence": 0.7,
-          "reasons": [
-            "1h RSI is 69 and rising."
-          ]
-        },
-        {
-          "agent": "macd",
-          "vote": "BUY",
-          "confidence": 0.55,
-          "reasons": [
-            "1h MACD is positive and expanding."
-          ]
-        },
-        {
-          "agent": "bollinger",
-          "vote": "SELL",
-          "confidence": 0.64,
-          "reasons": [
-            "Price is on the upper 15m band and the 4h trend is not against a fade."
-          ]
-        },
-        {
-          "agent": "volume",
-          "vote": "BUY",
-          "confidence": 0.85,
-          "reasons": [
-            "Volume is 5.0x the recent average on a green bar."
-          ]
-        },
-        {
-          "agent": "supportResistance",
-          "vote": "BUY",
-          "confidence": 0.6,
-          "reasons": [
-            "Price is sitting on a support cluster."
-          ]
-        },
-        {
-          "agent": "chartPatterns",
-          "vote": "BUY",
-          "confidence": 0.8,
-          "reasons": [
-            "Inverse Head & Shoulders leans up."
-          ]
-        },
-        {
-          "agent": "volatility",
-          "vote": "BUY",
-          "confidence": 0.5,
-          "reasons": [
-            "ATR is in a normal range and the 1h trend is up."
-          ]
-        },
-        {
-          "agent": "higherTimeframe",
-          "vote": "HOLD",
-          "confidence": 0.48,
-          "reasons": [
-            "The 1h and 4h trends do not agree."
-          ]
-        },
-        {
-          "agent": "breadth",
-          "vote": "BUY",
-          "confidence": 0.7000000000000001,
-          "reasons": [
-            "90% of the universe is up over 4h, and this coin is with them."
-          ]
-        },
-        {
-          "agent": "btcLeader",
-          "vote": "HOLD",
-          "confidence": 0.35,
-          "reasons": [
-            "Bitcoin has no clear 4h lead."
-          ]
-        },
-        {
-          "agent": "riskAdvocate",
-          "vote": "HOLD",
-          "confidence": 0.62,
-          "reasons": [
-            "The 4h trend and 1h RSI are arguing."
-          ]
-        }
-      ]
-    }
-  ],
+  "lastRunAt": "2026-12-23T01:41:21.599Z",
+  "positions": [],
   "closedTrades": [
     {
       "id": "BTCUSDT-1797745251",
@@ -1153,24 +1035,139 @@
           ]
         }
       ]
+    },
+    {
+      "id": "BNBUSDT-1797975004",
+      "symbol": "BNBUSDT",
+      "side": "BUY",
+      "qty": 0.29264684,
+      "entryFill": 458.5917,
+      "exitFill": 468.65298068,
+      "pnl": 2.80872438,
+      "pnlPct": 0.0838154346864056,
+      "fees": 0.13567762,
+      "exitReason": "target",
+      "openedAt": 1797975004,
+      "closedAt": 1797978600,
+      "margin": 33.51082519,
+      "riskAmount": 1.40436154,
+      "votes": [
+        {
+          "agent": "trend",
+          "vote": "HOLD",
+          "confidence": 0.4,
+          "reasons": [
+            "The 4h trend is mixed."
+          ]
+        },
+        {
+          "agent": "momentum",
+          "vote": "BUY",
+          "confidence": 0.7,
+          "reasons": [
+            "1h RSI is 69 and rising."
+          ]
+        },
+        {
+          "agent": "macd",
+          "vote": "BUY",
+          "confidence": 0.55,
+          "reasons": [
+            "1h MACD is positive and expanding."
+          ]
+        },
+        {
+          "agent": "bollinger",
+          "vote": "SELL",
+          "confidence": 0.64,
+          "reasons": [
+            "Price is on the upper 15m band and the 4h trend is not against a fade."
+          ]
+        },
+        {
+          "agent": "volume",
+          "vote": "BUY",
+          "confidence": 0.85,
+          "reasons": [
+            "Volume is 5.0x the recent average on a green bar."
+          ]
+        },
+        {
+          "agent": "supportResistance",
+          "vote": "BUY",
+          "confidence": 0.6,
+          "reasons": [
+            "Price is sitting on a support cluster."
+          ]
+        },
+        {
+          "agent": "chartPatterns",
+          "vote": "BUY",
+          "confidence": 0.8,
+          "reasons": [
+            "Inverse Head & Shoulders leans up."
+          ]
+        },
+        {
+          "agent": "volatility",
+          "vote": "BUY",
+          "confidence": 0.5,
+          "reasons": [
+            "ATR is in a normal range and the 1h trend is up."
+          ]
+        },
+        {
+          "agent": "higherTimeframe",
+          "vote": "HOLD",
+          "confidence": 0.48,
+          "reasons": [
+            "The 1h and 4h trends do not agree."
+          ]
+        },
+        {
+          "agent": "breadth",
+          "vote": "BUY",
+          "confidence": 0.7000000000000001,
+          "reasons": [
+            "90% of the universe is up over 4h, and this coin is with them."
+          ]
+        },
+        {
+          "agent": "btcLeader",
+          "vote": "HOLD",
+          "confidence": 0.35,
+          "reasons": [
+            "Bitcoin has no clear 4h lead."
+          ]
+        },
+        {
+          "agent": "riskAdvocate",
+          "vote": "HOLD",
+          "confidence": 0.62,
+          "reasons": [
+            "The 4h trend and 1h RSI are arguing."
+          ]
+        }
+      ]
     }
   ],
   "cooldowns": {
     "AVAXUSDT": 1797975000,
+    "BNBUSDT": 1797982200,
     "BTCUSDT": 1797894900,
     "ETHUSDT": 1797933600,
     "XRPUSDT": 1797847200
   },
   "agentStats": {
     "bollinger": {
-      "weight": 1,
-      "resolved": 0,
+      "weight": 0.9956363636363637,
+      "resolved": 1,
       "hits": 0
     },
     "breadth": {
-      "weight": 0.9893212424325749,
-      "resolved": 7,
-      "hits": 3
+      "weight": 0.990175543037969,
+      "resolved": 8,
+      "hits": 4
     },
     "btcLeader": {
       "weight": 0.9784758855598438,
@@ -1178,9 +1175,9 @@
       "hits": 3
     },
     "chartPatterns": {
-      "weight": 1.0395619446551128,
-      "resolved": 8,
-      "hits": 4
+      "weight": 1.0389233048721775,
+      "resolved": 9,
+      "hits": 5
     },
     "higherTimeframe": {
       "weight": 0.9784758855598438,
@@ -1188,14 +1185,14 @@
       "hits": 3
     },
     "macd": {
-      "weight": 0.9848422097046357,
-      "resolved": 8,
-      "hits": 3
+      "weight": 0.9835285171387912,
+      "resolved": 9,
+      "hits": 4
     },
     "momentum": {
-      "weight": 0.9910551635910714,
-      "resolved": 6,
-      "hits": 2
+      "weight": 0.988947221092021,
+      "resolved": 7,
+      "hits": 3
     },
     "riskAdvocate": {
       "weight": 0.9956363636363637,
@@ -1203,9 +1200,9 @@
       "hits": 0
     },
     "supportResistance": {
-      "weight": 1.0120145454545455,
-      "resolved": 2,
-      "hits": 2
+      "weight": 1.022130304895105,
+      "resolved": 3,
+      "hits": 3
     },
     "trend": {
       "weight": 0.9784758855598438,
@@ -1213,14 +1210,14 @@
       "hits": 3
     },
     "volatility": {
-      "weight": 0.9784758855598438,
-      "resolved": 9,
-      "hits": 3
+      "weight": 0.9753978147150564,
+      "resolved": 10,
+      "hits": 4
     },
     "volume": {
-      "weight": 0.9879854545454545,
-      "resolved": 2,
-      "hits": 0
+      "weight": 0.9852543104895105,
+      "resolved": 3,
+      "hits": 1
     }
   },
   "pendingMessages": []
