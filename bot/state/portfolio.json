@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "cash": 71.77165301,
+  "cash": 70.86295266,
   "equityPeak": 107.65747951,
   "dayKey": "2026-12-26",
   "dayStartEquity": 107.65747951,
   "paused": false,
   "pauseReason": null,
   "lastDailySummaryDay": "2026-12-19",
-  "lastRunAt": "2026-12-26T06:42:52.115Z",
+  "lastRunAt": "2026-12-26T13:46:43.269Z",
   "positions": [
     {
-      "id": "AVAXUSDT-1798267372",
+      "id": "AVAXUSDT-1798292803",
       "symbol": "AVAXUSDT",
       "side": "SELL",
-      "qty": 31.16057125,
-      "entryPrice": 5.745,
-      "entryFill": 5.743851,
-      "stop": 5.78067482,
-      "target": 5.64953818,
+      "qty": 30.91672956,
+      "entryPrice": 5.717,
+      "entryFill": 5.7158566,
+      "stop": 5.74583664,
+      "target": 5.63533207,
       "leverage": 5,
-      "margin": 35.79633566,
-      "notional": 178.98167832,
-      "entryFee": 0.08949084,
-      "riskAmount": 1.36305058,
-      "riskPct": 0.013884,
-      "openedAt": 1798267372,
-      "lastCheckedTime": 1798265700,
-      "confidence": 0.3884217444956077,
+      "margin": 35.34311854,
+      "notional": 176.71559268,
+      "entryFee": 0.0883578,
+      "riskAmount": 1.13960996,
+      "riskPct": 0.013395,
+      "openedAt": 1798292803,
+      "lastCheckedTime": 1798291800,
+      "confidence": 0.3394599553651697,
       "votes": [
         {
           "agent": "trend",
@@ -39,17 +39,17 @@
         {
           "agent": "momentum",
           "vote": "SELL",
-          "confidence": 0.42,
+          "confidence": 0.7,
           "reasons": [
-            "1h RSI is washed out at 26."
+            "1h RSI is 29 and falling."
           ]
         },
         {
           "agent": "macd",
-          "vote": "SELL",
-          "confidence": 0.55,
+          "vote": "HOLD",
+          "confidence": 0.3,
           "reasons": [
-            "1h MACD is negative and expanding."
+            "1h MACD has no fresh push."
           ]
         },
         {
@@ -79,7 +79,7 @@
         {
           "agent": "chartPatterns",
           "vote": "SELL",
-          "confidence": 0.8,
+          "confidence": 0.7875000000000001,
           "reasons": [
             "Head & Shoulders leans down."
           ]
@@ -103,9 +103,9 @@
         {
           "agent": "breadth",
           "vote": "SELL",
-          "confidence": 0.8,
+          "confidence": 0.5,
           "reasons": [
-            "0% of the universe is up over 4h, and this coin is with the sellers."
+            "30% of the universe is up over 4h, and this coin is with the sellers."
           ]
         },
         {
@@ -118,10 +118,10 @@
         },
         {
           "agent": "riskAdvocate",
-          "vote": "BUY",
-          "confidence": 0.58,
+          "vote": "HOLD",
+          "confidence": 0.25,
           "reasons": [
-            "Price is stretched below the short average."
+            "Nothing extreme to argue with."
           ]
         }
       ]
@@ -1609,11 +1609,125 @@
           ]
         }
       ]
+    },
+    {
+      "id": "AVAXUSDT-1798267372",
+      "symbol": "AVAXUSDT",
+      "side": "SELL",
+      "qty": 31.16057125,
+      "entryFill": 5.743851,
+      "exitFill": 5.78183095,
+      "pnl": -1.36305051,
+      "pnlPct": -0.038077934092095284,
+      "fees": 0.17957342,
+      "exitReason": "stop",
+      "openedAt": 1798267372,
+      "closedAt": 1798269300,
+      "margin": 35.79633566,
+      "riskAmount": 1.36305058,
+      "votes": [
+        {
+          "agent": "trend",
+          "vote": "SELL",
+          "confidence": 0.88,
+          "reasons": [
+            "4h 50 EMA is below the 200 EMA and price is below both."
+          ]
+        },
+        {
+          "agent": "momentum",
+          "vote": "SELL",
+          "confidence": 0.42,
+          "reasons": [
+            "1h RSI is washed out at 26."
+          ]
+        },
+        {
+          "agent": "macd",
+          "vote": "SELL",
+          "confidence": 0.55,
+          "reasons": [
+            "1h MACD is negative and expanding."
+          ]
+        },
+        {
+          "agent": "bollinger",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Price is inside the 15m bands."
+          ]
+        },
+        {
+          "agent": "volume",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Volume is ordinary."
+          ]
+        },
+        {
+          "agent": "supportResistance",
+          "vote": "HOLD",
+          "confidence": 0.28,
+          "reasons": [
+            "Price is not close to a support or resistance cluster."
+          ]
+        },
+        {
+          "agent": "chartPatterns",
+          "vote": "SELL",
+          "confidence": 0.8,
+          "reasons": [
+            "Head & Shoulders leans down."
+          ]
+        },
+        {
+          "agent": "volatility",
+          "vote": "SELL",
+          "confidence": 0.5,
+          "reasons": [
+            "ATR is in a normal range and the 1h trend is down."
+          ]
+        },
+        {
+          "agent": "higherTimeframe",
+          "vote": "SELL",
+          "confidence": 0.72,
+          "reasons": [
+            "The 1h and 4h trends agree down."
+          ]
+        },
+        {
+          "agent": "breadth",
+          "vote": "SELL",
+          "confidence": 0.8,
+          "reasons": [
+            "0% of the universe is up over 4h, and this coin is with the sellers."
+          ]
+        },
+        {
+          "agent": "btcLeader",
+          "vote": "HOLD",
+          "confidence": 0.35,
+          "reasons": [
+            "Bitcoin has no clear 4h lead."
+          ]
+        },
+        {
+          "agent": "riskAdvocate",
+          "vote": "BUY",
+          "confidence": 0.58,
+          "reasons": [
+            "Price is stretched below the short average."
+          ]
+        }
+      ]
     }
   ],
   "cooldowns": {
     "ADAUSDT": 1798128900,
-    "AVAXUSDT": 1798046100,
+    "AVAXUSDT": 1798272900,
     "BNBUSDT": 1797982200,
     "BTCUSDT": 1797894900,
     "ETHUSDT": 1797933600,
@@ -1626,8 +1740,8 @@
       "hits": 0
     },
     "breadth": {
-      "weight": 0.9967738012270748,
-      "resolved": 11,
+      "weight": 0.9970318971289088,
+      "resolved": 12,
       "hits": 6
     },
     "btcLeader": {
@@ -1636,29 +1750,29 @@
       "hits": 3
     },
     "chartPatterns": {
-      "weight": 1.0408383239307997,
-      "resolved": 12,
+      "weight": 1.0396582145380748,
+      "resolved": 13,
       "hits": 7
     },
     "higherTimeframe": {
-      "weight": 0.9705088466807091,
-      "resolved": 11,
+      "weight": 0.9641408662189798,
+      "resolved": 12,
       "hits": 4
     },
     "macd": {
-      "weight": 0.9793568226205588,
-      "resolved": 11,
+      "weight": 0.9766446404472777,
+      "resolved": 12,
       "hits": 5
     },
     "momentum": {
-      "weight": 0.9832119454761463,
-      "resolved": 9,
+      "weight": 0.9797549898380546,
+      "resolved": 10,
       "hits": 4
     },
     "riskAdvocate": {
-      "weight": 0.9956363636363637,
-      "resolved": 1,
-      "hits": 0
+      "weight": 0.9959854545454545,
+      "resolved": 2,
+      "hits": 1
     },
     "supportResistance": {
       "weight": 1.0340741662177824,
@@ -1666,13 +1780,13 @@
       "hits": 4
     },
     "trend": {
-      "weight": 0.9705088466807091,
-      "resolved": 11,
+      "weight": 0.9641408662189798,
+      "resolved": 12,
       "hits": 4
     },
     "volatility": {
-      "weight": 0.9728064429971248,
-      "resolved": 13,
+      "weight": 0.9709819275573548,
+      "resolved": 14,
       "hits": 6
     },
     "volume": {
