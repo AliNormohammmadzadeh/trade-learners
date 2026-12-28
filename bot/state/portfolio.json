@@ -1,132 +1,14 @@
 {
   "version": 1,
-  "cash": 66.91283173,
+  "cash": 102.95875628,
   "equityPeak": 107.65747951,
   "dayKey": "2026-12-28",
   "dayStartEquity": 101.87363119,
   "paused": false,
   "pauseReason": null,
   "lastDailySummaryDay": "2026-12-26",
-  "lastRunAt": "2026-12-28T05:00:12.383Z",
-  "positions": [
-    {
-      "id": "AVAXUSDT-1798434012",
-      "symbol": "AVAXUSDT",
-      "side": "SELL",
-      "qty": 29.69720582,
-      "entryPrice": 5.62,
-      "entryFill": 5.618876,
-      "stop": 5.65570552,
-      "target": 5.52500146,
-      "leverage": 5,
-      "margin": 33.3729834,
-      "notional": 166.86491702,
-      "entryFee": 0.08343246,
-      "riskAmount": 1.29475429,
-      "riskPct": 0.014052,
-      "openedAt": 1798434012,
-      "lastCheckedTime": 1798433100,
-      "confidence": 0.4052471128154249,
-      "votes": [
-        {
-          "agent": "trend",
-          "vote": "SELL",
-          "confidence": 0.88,
-          "reasons": [
-            "4h 50 EMA is below the 200 EMA and price is below both."
-          ]
-        },
-        {
-          "agent": "momentum",
-          "vote": "SELL",
-          "confidence": 0.7,
-          "reasons": [
-            "1h RSI is 30 and falling."
-          ]
-        },
-        {
-          "agent": "macd",
-          "vote": "SELL",
-          "confidence": 0.55,
-          "reasons": [
-            "1h MACD is negative and expanding."
-          ]
-        },
-        {
-          "agent": "bollinger",
-          "vote": "HOLD",
-          "confidence": 0.25,
-          "reasons": [
-            "Price is inside the 15m bands."
-          ]
-        },
-        {
-          "agent": "volume",
-          "vote": "HOLD",
-          "confidence": 0.25,
-          "reasons": [
-            "Volume is ordinary."
-          ]
-        },
-        {
-          "agent": "supportResistance",
-          "vote": "HOLD",
-          "confidence": 0.28,
-          "reasons": [
-            "Price is not close to a support or resistance cluster."
-          ]
-        },
-        {
-          "agent": "chartPatterns",
-          "vote": "SELL",
-          "confidence": 0.8,
-          "reasons": [
-            "Head & Shoulders leans down."
-          ]
-        },
-        {
-          "agent": "volatility",
-          "vote": "SELL",
-          "confidence": 0.5,
-          "reasons": [
-            "ATR is in a normal range and the 1h trend is down."
-          ]
-        },
-        {
-          "agent": "higherTimeframe",
-          "vote": "SELL",
-          "confidence": 0.72,
-          "reasons": [
-            "The 1h and 4h trends agree down."
-          ]
-        },
-        {
-          "agent": "breadth",
-          "vote": "SELL",
-          "confidence": 0.8,
-          "reasons": [
-            "0% of the universe is up over 4h, and this coin is with the sellers."
-          ]
-        },
-        {
-          "agent": "btcLeader",
-          "vote": "HOLD",
-          "confidence": 0.35,
-          "reasons": [
-            "Bitcoin has no clear 4h lead."
-          ]
-        },
-        {
-          "agent": "riskAdvocate",
-          "vote": "HOLD",
-          "confidence": 0.25,
-          "reasons": [
-            "Nothing extreme to argue with."
-          ]
-        }
-      ]
-    }
-  ],
+  "lastRunAt": "2026-12-28T14:04:14.654Z",
+  "positions": [],
   "closedTrades": [
     {
       "id": "BTCUSDT-1797745251",
@@ -2293,11 +2175,125 @@
           ]
         }
       ]
+    },
+    {
+      "id": "AVAXUSDT-1798434012",
+      "symbol": "AVAXUSDT",
+      "side": "SELL",
+      "qty": 29.69720582,
+      "entryFill": 5.618876,
+      "exitFill": 5.52610646,
+      "pnl": 2.58950869,
+      "pnlPct": 0.0775929637144757,
+      "fees": 0.16548742,
+      "exitReason": "target",
+      "openedAt": 1798434012,
+      "closedAt": 1798442100,
+      "margin": 33.3729834,
+      "riskAmount": 1.29475429,
+      "votes": [
+        {
+          "agent": "trend",
+          "vote": "SELL",
+          "confidence": 0.88,
+          "reasons": [
+            "4h 50 EMA is below the 200 EMA and price is below both."
+          ]
+        },
+        {
+          "agent": "momentum",
+          "vote": "SELL",
+          "confidence": 0.7,
+          "reasons": [
+            "1h RSI is 30 and falling."
+          ]
+        },
+        {
+          "agent": "macd",
+          "vote": "SELL",
+          "confidence": 0.55,
+          "reasons": [
+            "1h MACD is negative and expanding."
+          ]
+        },
+        {
+          "agent": "bollinger",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Price is inside the 15m bands."
+          ]
+        },
+        {
+          "agent": "volume",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Volume is ordinary."
+          ]
+        },
+        {
+          "agent": "supportResistance",
+          "vote": "HOLD",
+          "confidence": 0.28,
+          "reasons": [
+            "Price is not close to a support or resistance cluster."
+          ]
+        },
+        {
+          "agent": "chartPatterns",
+          "vote": "SELL",
+          "confidence": 0.8,
+          "reasons": [
+            "Head & Shoulders leans down."
+          ]
+        },
+        {
+          "agent": "volatility",
+          "vote": "SELL",
+          "confidence": 0.5,
+          "reasons": [
+            "ATR is in a normal range and the 1h trend is down."
+          ]
+        },
+        {
+          "agent": "higherTimeframe",
+          "vote": "SELL",
+          "confidence": 0.72,
+          "reasons": [
+            "The 1h and 4h trends agree down."
+          ]
+        },
+        {
+          "agent": "breadth",
+          "vote": "SELL",
+          "confidence": 0.8,
+          "reasons": [
+            "0% of the universe is up over 4h, and this coin is with the sellers."
+          ]
+        },
+        {
+          "agent": "btcLeader",
+          "vote": "HOLD",
+          "confidence": 0.35,
+          "reasons": [
+            "Bitcoin has no clear 4h lead."
+          ]
+        },
+        {
+          "agent": "riskAdvocate",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Nothing extreme to argue with."
+          ]
+        }
+      ]
     }
   ],
   "cooldowns": {
     "ADAUSDT": 1798363800,
-    "AVAXUSDT": 1798302600,
+    "AVAXUSDT": 1798445700,
     "BNBUSDT": 1797982200,
     "BTCUSDT": 1798382700,
     "DOGEUSDT": 1798424100,
@@ -2311,9 +2307,9 @@
       "hits": 1
     },
     "breadth": {
-      "weight": 0.9728759462359721,
-      "resolved": 17,
-      "hits": 6
+      "weight": 0.9681887276799516,
+      "resolved": 18,
+      "hits": 7
     },
     "btcLeader": {
       "weight": 0.9784758855598438,
@@ -2321,24 +2317,24 @@
       "hits": 3
     },
     "chartPatterns": {
-      "weight": 1.0097539367305681,
-      "resolved": 18,
-      "hits": 7
+      "weight": 1.0040081045507434,
+      "resolved": 19,
+      "hits": 8
     },
     "higherTimeframe": {
-      "weight": 0.9288944982383484,
-      "resolved": 16,
-      "hits": 4
-    },
-    "macd": {
-      "weight": 0.9595542617806101,
-      "resolved": 15,
+      "weight": 0.9221384939348362,
+      "resolved": 17,
       "hits": 5
     },
+    "macd": {
+      "weight": 0.955405305453546,
+      "resolved": 16,
+      "hits": 6
+    },
     "momentum": {
-      "weight": 0.94163665645124,
-      "resolved": 15,
-      "hits": 4
+      "weight": 0.9352288008582178,
+      "resolved": 16,
+      "hits": 5
     },
     "riskAdvocate": {
       "weight": 0.9959854545454545,
@@ -2351,14 +2347,14 @@
       "hits": 4
     },
     "trend": {
-      "weight": 0.9288944982383484,
-      "resolved": 16,
-      "hits": 4
+      "weight": 0.9221384939348362,
+      "resolved": 17,
+      "hits": 5
     },
     "volatility": {
-      "weight": 0.942425370184994,
-      "resolved": 19,
-      "hits": 6
+      "weight": 0.9374313405701945,
+      "resolved": 20,
+      "hits": 7
     },
     "volume": {
       "weight": 0.985573708526456,
