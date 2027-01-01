@@ -7,7 +7,7 @@
   "paused": false,
   "pauseReason": null,
   "lastDailySummaryDay": "2026-12-31",
-  "lastRunAt": "2027-01-01T00:10:28.148Z",
+  "lastRunAt": "2027-01-01T06:55:28.911Z",
   "positions": [
     {
       "id": "LINKUSDT-1798762228",
@@ -25,7 +25,7 @@
       "riskAmount": 1.31277921,
       "riskPct": 0.013427,
       "openedAt": 1798762228,
-      "lastCheckedTime": 1798760700,
+      "lastCheckedTime": 1798785000,
       "confidence": 0.3427092559710784,
       "votes": [
         {
