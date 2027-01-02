@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "cash": 68.06796091,
+  "cash": 69.94350379,
   "equityPeak": 107.65747951,
   "dayKey": "2027-01-02",
   "dayStartEquity": 96.45814172,
   "paused": false,
   "pauseReason": null,
   "lastDailySummaryDay": "2026-12-31",
-  "lastRunAt": "2027-01-02T09:30:28.338Z",
+  "lastRunAt": "2027-01-02T16:31:54.809Z",
   "positions": [
     {
-      "id": "ADAUSDT-1798882228",
-      "symbol": "ADAUSDT",
+      "id": "LINKUSDT-1798907514",
+      "symbol": "LINKUSDT",
       "side": "SELL",
-      "qty": 1179.61411571,
-      "entryPrice": 0.1185,
-      "entryFill": 0.1184763,
-      "stop": 0.11952585,
-      "target": 0.11595094,
-      "leverage": 4.114824370385369,
-      "margin": 33.9641023,
-      "notional": 139.75631586,
-      "entryFee": 0.06987816,
-      "riskAmount": 1.40665432,
-      "riskPct": 0.013777,
-      "openedAt": 1798882228,
-      "lastCheckedTime": 1798881300,
-      "confidence": 0.3776959589050832,
+      "qty": 20.6654802,
+      "entryPrice": 6.983,
+      "entryFill": 6.9816034,
+      "stop": 7.04600389,
+      "target": 6.82768407,
+      "leverage": 4.134091333995336,
+      "margin": 34.8996128,
+      "notional": 144.27818684,
+      "entryFee": 0.07213909,
+      "riskAmount": 1.50494708,
+      "riskPct": 0.014344,
+      "openedAt": 1798907514,
+      "lastCheckedTime": 1798906500,
+      "confidence": 0.43444065155355105,
       "votes": [
         {
           "agent": "trend",
@@ -41,15 +41,15 @@
           "vote": "SELL",
           "confidence": 0.42,
           "reasons": [
-            "1h RSI is washed out at 25."
+            "1h RSI is washed out at 27."
           ]
         },
         {
           "agent": "macd",
-          "vote": "HOLD",
-          "confidence": 0.3,
+          "vote": "SELL",
+          "confidence": 0.55,
           "reasons": [
-            "1h MACD has no fresh push."
+            "1h MACD is negative and expanding."
           ]
         },
         {
@@ -103,15 +103,15 @@
         {
           "agent": "breadth",
           "vote": "SELL",
-          "confidence": 0.7,
+          "confidence": 0.8,
           "reasons": [
-            "10% of the universe is up over 4h, and this coin is with the sellers."
+            "0% of the universe is up over 4h, and this coin is with the sellers."
           ]
         },
         {
           "agent": "btcLeader",
           "vote": "SELL",
-          "confidence": 0.6696085821775668,
+          "confidence": 0.7111770552654407,
           "reasons": [
             "Bitcoin is leading down and this coin still moves with it."
           ]
@@ -3205,10 +3205,124 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ADAUSDT-1798882228",
+      "symbol": "ADAUSDT",
+      "side": "SELL",
+      "qty": 1179.61411571,
+      "entryFill": 0.1184763,
+      "exitFill": 0.11597413,
+      "pnl": 2.81331431,
+      "pnlPct": 0.08283199376654804,
+      "fees": 0.13828052,
+      "exitReason": "target",
+      "openedAt": 1798882228,
+      "closedAt": 1798904700,
+      "margin": 33.9641023,
+      "riskAmount": 1.40665432,
+      "votes": [
+        {
+          "agent": "trend",
+          "vote": "SELL",
+          "confidence": 0.88,
+          "reasons": [
+            "4h 50 EMA is below the 200 EMA and price is below both."
+          ]
+        },
+        {
+          "agent": "momentum",
+          "vote": "SELL",
+          "confidence": 0.42,
+          "reasons": [
+            "1h RSI is washed out at 25."
+          ]
+        },
+        {
+          "agent": "macd",
+          "vote": "HOLD",
+          "confidence": 0.3,
+          "reasons": [
+            "1h MACD has no fresh push."
+          ]
+        },
+        {
+          "agent": "bollinger",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Price is inside the 15m bands."
+          ]
+        },
+        {
+          "agent": "volume",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Volume is ordinary."
+          ]
+        },
+        {
+          "agent": "supportResistance",
+          "vote": "HOLD",
+          "confidence": 0.28,
+          "reasons": [
+            "Price is not close to a support or resistance cluster."
+          ]
+        },
+        {
+          "agent": "chartPatterns",
+          "vote": "SELL",
+          "confidence": 0.8,
+          "reasons": [
+            "Head & Shoulders leans down."
+          ]
+        },
+        {
+          "agent": "volatility",
+          "vote": "SELL",
+          "confidence": 0.5,
+          "reasons": [
+            "ATR is in a normal range and the 1h trend is down."
+          ]
+        },
+        {
+          "agent": "higherTimeframe",
+          "vote": "SELL",
+          "confidence": 0.72,
+          "reasons": [
+            "The 1h and 4h trends agree down."
+          ]
+        },
+        {
+          "agent": "breadth",
+          "vote": "SELL",
+          "confidence": 0.7,
+          "reasons": [
+            "10% of the universe is up over 4h, and this coin is with the sellers."
+          ]
+        },
+        {
+          "agent": "btcLeader",
+          "vote": "SELL",
+          "confidence": 0.6696085821775668,
+          "reasons": [
+            "Bitcoin is leading down and this coin still moves with it."
+          ]
+        },
+        {
+          "agent": "riskAdvocate",
+          "vote": "HOLD",
+          "confidence": 0.25,
+          "reasons": [
+            "Nothing extreme to argue with."
+          ]
+        }
+      ]
     }
   ],
   "cooldowns": {
-    "ADAUSDT": 1798881300,
+    "ADAUSDT": 1798908300,
     "AVAXUSDT": 1798445700,
     "BNBUSDT": 1797982200,
     "BTCUSDT": 1798852500,
@@ -3224,24 +3338,24 @@
       "hits": 1
     },
     "breadth": {
-      "weight": 0.9409029929165397,
-      "resolved": 23,
-      "hits": 9
-    },
-    "btcLeader": {
-      "weight": 0.9558724319332653,
-      "resolved": 12,
-      "hits": 4
-    },
-    "chartPatterns": {
-      "weight": 0.9524853314083712,
-      "resolved": 26,
+      "weight": 0.9399836946596871,
+      "resolved": 24,
       "hits": 10
     },
+    "btcLeader": {
+      "weight": 0.9531417678133868,
+      "resolved": 13,
+      "hits": 5
+    },
+    "chartPatterns": {
+      "weight": 0.9498000184092151,
+      "resolved": 27,
+      "hits": 11
+    },
     "higherTimeframe": {
-      "weight": 0.8696335063543394,
-      "resolved": 24,
-      "hits": 7
+      "weight": 0.8677199687031352,
+      "resolved": 25,
+      "hits": 8
     },
     "macd": {
       "weight": 0.9298506600826357,
@@ -3249,9 +3363,9 @@
       "hits": 8
     },
     "momentum": {
-      "weight": 0.8868870948320471,
-      "resolved": 22,
-      "hits": 6
+      "weight": 0.8828452181545743,
+      "resolved": 23,
+      "hits": 7
     },
     "riskAdvocate": {
       "weight": 0.9959854545454545,
@@ -3264,14 +3378,14 @@
       "hits": 6
     },
     "trend": {
-      "weight": 0.8696335063543394,
-      "resolved": 24,
-      "hits": 7
+      "weight": 0.8677199687031352,
+      "resolved": 25,
+      "hits": 8
     },
     "volatility": {
-      "weight": 0.8935328335143022,
-      "resolved": 27,
-      "hits": 9
+      "weight": 0.8919449436752633,
+      "resolved": 28,
+      "hits": 10
     },
     "volume": {
       "weight": 0.9895513412561043,
